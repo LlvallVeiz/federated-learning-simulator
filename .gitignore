@@ -1,0 +1,14 @@
+# Binaries
+/fedsim
+*.exe
+*.test
+*.out
+
+# Generated experiment exports (regenerate with cmd/fedsim -csv/-json)
+/results.csv
+/results.json
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
